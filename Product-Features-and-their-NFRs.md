@@ -1,7 +1,22 @@
-Features + NFR
+# Contents
+1. [Tools](#tools)
+   1. [Calorie Calculator](#calorie-calculator)
+   2. [Calorie Tracker](#calorie-tracker)
+   3. [BMI Calculator](#bmi-calculator)
+   4. [BMR Calculator](#bmr-calculator)
+   5. [TDEE Calculator](#tdee-calculator)
+   6. [Body Part Circumference Logger](#body-part-circumference-logger)
+2. [Login Form](#login-form)
+3. [User Profile](#user-profile)
+4. [Articles](#articles)
+5. [Home Screen](#home-screen)
+6. [General](#general)
 
+---
+<a name="tools"></a>
 **TOOLS**
 
+<a name="calorie-calculator"></a>
 Calorie calculator:
 
 Features:
@@ -19,6 +34,9 @@ NFR:
 - Gives the user the choice to save a food item in a history list ( **Data retention** )
 - _The food database should query the_ [_main database_](https://calorii.oneden.com/) _for updates once a week (__**Data integrity)**_ _(?)_
 
+---
+
+<a name="calorie-tracker"></a>
 _Calorie tracker__: (? please)_
 
 Features:
@@ -37,6 +55,8 @@ NFR:
 - _The meal score should account for macro distribution, vitamins, minerals and calorie intake (for now, we'll abide by_ [_this_](https://www.livestrong.com/article/440135-recommended-calorie-intake-for-one-meal/) _regarding kcals)_ (?) (**Compliance)**
 - _The score could be either a grade (A, B, C etc.) or a number from 0 to 100. Scores could be displayed on an user's profile._ (?)
 
+---
+<a name="bmi-calculator"></a>
 BMI (Body Mass Index) Calculator
 
 Features:
@@ -52,6 +72,8 @@ NFR:
 - The resulting value should be represented by a clear and concise way to the user (**Usability)**
 - The resulting value can be cached in the user's memory ([**Eficiănci**](https://i.insider.com/601448566dfbe10018e00c5d?width=700&format=jpeg&auto=webp)**)**
 
+---
+<a name="bmr-calculator"></a>
 BMR (Basal Metabolic Rate) Calculator
 
 Features:
@@ -65,6 +87,8 @@ NFR:
 - Use [this calculator](https://www.calculator.net/bmr-calculator.html) as reference
 - Clearly informs the user what these formulas are how they are computed
 
+---
+<a name="tdee-calculator"></a>
 TDEE (Total Daily Energy Expenditure) Calculator
 
 Features:
@@ -83,6 +107,8 @@ NFR:
 - Diet presets should include Keto, Low-Carb, Zone, Paleo, High-Protein, Mediterranean (and others if needed.) (**I'm out of tags send help)**
 - _Food recommendations should be done by either AI or by suggesting the user a preset made by the devs or forwarding them to other resources (videos, articles, books etc.)_ (?) **(I don't even know how to even begin looking for a label for this one, maybe it's due to sleep deprivation tho)**
 
+---
+<a name="body-part-circumference-logger"></a>
 Body part circumference Logger
 
 Features:
@@ -98,6 +124,8 @@ NFR:
 - Users can insert data by either searching for the body part from a list _or__by clicking on the desired part on a human image_ (?) (**Usability, especially the latter part)**
 - _Data could be displayed on a human muscle map. It could be by either displaying numbers or coloring the muscles with different intensities (this second idea depends a lot on the person's frame, weight and other factors)_ (?)
 
+---
+<a name="login-form"></a>
 **Login form**
 
 Features:
@@ -115,10 +143,11 @@ NFR:
 - The app interface should acknowledge you logged in successfully or tell you that you inserted your data wrongly (don't tell the user which; it can help attackers get more data to break into a user's account)
 - The interface should be clean and easy to use
 
+---
+<a name="user-profile"></a>
 **User profile**
 
 Features:
-
 - Has the following sections:
 
 1. Data about the person: _status (shown with an emoji), profile picture_ (?), first/second name, place of birth, birthday, hobbies, a description about themselves, account's birthday _etc._ (?)
@@ -137,6 +166,9 @@ NFR:
 - Health and Fitness data shouldn't be clustered. They should also be separated into sections
 - User's created articles should be listed separately and filtered/sorted by various criteria
 
+---
+
+<a name="articles"></a>
 **Articles**
 
 Features:
@@ -158,6 +190,9 @@ NFR:
 - _Articles with higher priority should be indicated on the_ _ **Articles** _ _page by displaying them differently (by adding some contour to them) (?)_
 - CRUD operations should be basic, easy to use, and available to the authorized users
 
+---
+
+<a name="home-screen"></a>
 **Home Screen**
 
 Features **:**
@@ -170,6 +205,8 @@ NFR:
 
 - The test should ask simple questions and give the user a direction to follow
 - The login button should be clearly visible and catch the attention of already existing users
+
+---
 
 **General**
 
