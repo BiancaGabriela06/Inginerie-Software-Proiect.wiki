@@ -187,7 +187,7 @@ Features:
 NFR:
 
 - Reactions are expressed by emojis
-- _Articles with higher priority should be indicated on the_ _ **Articles** _ _page by displaying them differently (by adding some contour to them) (?)_
+- _Articles with higher priority should be indicated on the __**Articles**__ page by displaying them differently (by adding some contour to them) (?)_
 - CRUD operations should be basic, easy to use, and available to the authorized users
 
 ---
