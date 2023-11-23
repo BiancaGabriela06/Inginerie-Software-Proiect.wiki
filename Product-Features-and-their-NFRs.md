@@ -1,4 +1,4 @@
-# Contents
+### Contents
 1. [Tools](#tools)
    1. [Calorie Calculator](#calorie-calculator)
    2. [Calorie Tracker](#calorie-tracker)
@@ -11,6 +11,7 @@
 4. [Articles](#articles)
 5. [Home Screen](#home-screen)
 6. [General](#general)
+7. [Misc](#misc)
 
 ---
 <a name="tools"></a>
@@ -32,7 +33,7 @@ NFR:
 - Tells the user the formulas used (**Documentation)**
 - Shows the user how the inputted values change the total calories formula by using a weighted sum with different colors (**Transparency, Usability)**
 - Gives the user the choice to save a food item in a history list ( **Data retention** )
-- _The food database should query the_ [_main database_](https://calorii.oneden.com/) _for updates once a week (__**Data integrity)**_ _(?)_
+- _The food database should query the_ [_main database_](https://calorii.oneden.com/) _for updates once a week __(**Data integrity**)__ (?)_
 
 ---
 
@@ -223,3 +224,8 @@ NFR:
 - Users can choose to display specific data to what audience they want (publicly, friends, specific people, no one) (**Data privacy)**
 - Devs should use [Bootstrap](https://getbootstrap.com/), mostly, for icons
 - Site paths should be clear and use intuitive names
+
+
+<a name="misc"></a>
+Misc
+1. (?) refers to features/nfrs we can't promise to deliver, but we surely thought of implementing, going beyond our user stories
